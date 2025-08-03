@@ -36,14 +36,14 @@ graph TD
     D --> H[services/filter-category-service];
     H --> F;
 
-    style A fill:#f9f,stroke:#333,stroke-width:2px;
-    style B fill:#bbf,stroke:#333,stroke-width:2px;
-    style C fill:#bbf,stroke:#333,stroke-width:2px;
-    style D fill:#bbf,stroke:#333,stroke-width:2px;
-    style E fill:#ccf,stroke:#333,stroke-width:2px;
-    style F fill:#9f9,stroke:#333,stroke-width:2px;
-    style G fill:#ccf,stroke:#333,stroke-width:2px;
-    style H fill:#ccf,stroke:#333,stroke-width:2px;
+    style A fill:#bbs,stroke:#333,stroke-width:2px;
+    style B fill:#bbs,stroke:#333,stroke-width:2px;
+    style C fill:#bbs,stroke:#333,stroke-width:2px;
+    style D fill:#bbs,stroke:#333,stroke-width:2px;
+    style E fill:#bbs,stroke:#333,stroke-width:2px;
+    style F fill:#bbs,stroke:#333,stroke-width:2px;
+    style G fill:#bbs,stroke:#333,stroke-width:2px;
+    style H fill:#bbs,stroke:#333,stroke-width:2px;
 ```
 
 * _server.ts_: É o ponto de entrada da aplicação. Ele cria e inicia o servidor HTTP.
